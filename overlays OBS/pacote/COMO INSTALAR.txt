@@ -61,6 +61,8 @@ novo: clique em "Instalar no OBS" em cada cena, como no passo 4.
 
 SE ALGO NÃO FUNCIONAR
 ---------------------
+- Rode "Diagnostico do OBS.bat" (com o OBS e o painel abertos). Ele só LÊ o OBS, não muda
+  nenhuma configuração, e gera um .zip na pasta "diagnostico" para mandar a quem dá suporte.
 - Luz "OBS" vermelha: o OBS está aberto? O WebSocket está ativado (passo 2)?
 - Luz "Cena" vermelha: clique em "Instalar no OBS" nessa cena.
 - Painel não abre no navegador: a janela preta está aberta? Se fechou,

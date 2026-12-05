@@ -12,3 +12,6 @@ desktop.ini
 
 # salvamentos automáticos do EffectCraft
 projetos/EffectCraft Auto-Save/
+
+# resultados do diagnóstico do OBS
+overlays OBS/diagnostico/

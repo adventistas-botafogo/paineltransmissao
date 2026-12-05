@@ -8,6 +8,11 @@ A versão atual fica em `versao.json`. Ela aparece no topo do painel, na janela 
 3. Gere o pacote com `pacote\gerar-pacote.ps1`.
 4. Grave a versão no git com `git commit` e `git tag vX.Y`.
 
+## 1.1.2 — 2026-12-04
+Diagnóstico do OBS.
+- **"Diagnostico do OBS.bat":** só LÊ o OBS (não muda nenhuma configuração) e gera um .zip com relatório e imagens na pasta `diagnostico`. Confere versões do OBS e do WebSocket, canvas, cenas e camadas, as fontes dos overlays, modo estúdio, perfil, serviço de transmissão (sem copiar a chave), desempenho e se o painel está entregando os overlays.
+- Teste de entrada opcional, que só roda com a transmissão e a gravação desligadas.
+
 ## 1.1.1 — 2026-11-21
 Painel no celular.
 - As telas **Prévia** e **No ar** ficam pequenas e lado a lado no topo, e os controles aparecem logo abaixo.
